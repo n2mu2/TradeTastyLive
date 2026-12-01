@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T04:34:21.939809+05:30",
-  "spot": 25455.34,
+  "generated_at": "2026-12-02T03:09:56.307307+05:30",
+  "spot": 25489.5,
   "results": {
     "next_week": {
       "bull": null,
@@ -8,49 +8,49 @@
       "sideways": null,
       "v2": {
         "bull": {
-          "spot": 25455.34,
+          "spot": 25489.5,
           "sell_strike": 25150,
           "sell_type": "PE",
           "buy_strike": 24800,
           "buy_type": "PE",
-          "sell_price": 57.72,
-          "buy_price": 11.06,
+          "sell_price": 60.14,
+          "buy_price": 13.85,
           "sell_tv_symbol": "NIFTY08DEC2625150PE",
           "buy_tv_symbol": "NIFTY08DEC2624800PE",
-          "stop_loss_spot": 25103.3,
+          "stop_loss_spot": 25103.7,
           "metrics": {
-            "max_profit": 3033.0,
-            "max_loss": 19717.0,
+            "max_profit": 3009.0,
+            "max_loss": 19741.0,
             "width": 350,
-            "credit": 46.66,
+            "credit": 46.29,
             "risk_reward": 0.15,
-            "pop": 77.4
+            "pop": 77.5
           }
         },
         "bear": null,
         "sideways": {
-          "spot": 25455.34,
+          "spot": 25489.5,
           "sell_put_strike": 25150,
-          "sell_call_strike": 25850,
+          "sell_call_strike": 25900,
           "buy_put_strike": 24800,
-          "buy_call_strike": 26200,
-          "sell_put_price": 57.72,
-          "sell_call_price": 53.99,
-          "buy_put_price": 11.06,
-          "buy_call_price": 10.01,
+          "buy_call_strike": 26300,
+          "sell_put_price": 60.14,
+          "sell_call_price": 56.71,
+          "buy_put_price": 13.85,
+          "buy_call_price": 11.94,
           "sell_put_tv": "NIFTY08DEC2625150PE",
-          "sell_call_tv": "NIFTY08DEC2625850CE",
+          "sell_call_tv": "NIFTY08DEC2625900CE",
           "buy_put_tv": "NIFTY08DEC2624800PE",
-          "buy_call_tv": "NIFTY08DEC2626200CE",
-          "stop_loss_spot_low": 25059.4,
-          "stop_loss_spot_high": 25940.6,
+          "buy_call_tv": "NIFTY08DEC2626300CE",
+          "stop_loss_spot_low": 25058.9,
+          "stop_loss_spot_high": 25991.1,
           "metrics": {
-            "max_profit": 5892.0,
-            "max_loss": 16858.0,
+            "max_profit": 5919.0,
+            "max_loss": 20081.0,
             "width": 350,
-            "credit": 90.64,
-            "risk_reward": 0.35,
-            "pop": 56.9
+            "credit": 91.06,
+            "risk_reward": 0.29,
+            "pop": 56.3
           }
         }
       }
