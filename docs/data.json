@@ -1,56 +1,99 @@
 {
-  "generated_at": "2026-12-02T03:09:56.307307+05:30",
-  "spot": 25489.5,
+  "generated_at": "2026-12-02T13:00:10.440562+05:30",
+  "spot": 25472.12,
   "results": {
     "next_week": {
       "bull": null,
       "bear": null,
-      "sideways": null,
+      "sideways": {
+        "spot": 25472.12,
+        "sell_put_strike": 25100,
+        "sell_call_strike": 25900,
+        "buy_put_strike": 24800,
+        "buy_call_strike": 26200,
+        "sell_put_price": 37.25,
+        "sell_call_price": 35.81,
+        "buy_put_price": 7.65,
+        "buy_call_price": 7.79,
+        "sell_put_tv": "NIFTY08DEC2625100PE",
+        "sell_call_tv": "NIFTY08DEC2625900CE",
+        "buy_put_tv": "NIFTY08DEC2624800PE",
+        "buy_call_tv": "NIFTY08DEC2626200CE",
+        "stop_loss_spot_low": 25042.4,
+        "stop_loss_spot_high": 25957.6,
+        "metrics": {
+          "max_profit": 3745.0,
+          "max_loss": 15755.0,
+          "width": 300,
+          "credit": 57.62,
+          "risk_reward": 0.24,
+          "pop": 66.9
+        }
+      },
       "v2": {
         "bull": {
-          "spot": 25489.5,
-          "sell_strike": 25150,
+          "spot": 25472.12,
+          "sell_strike": 25200,
           "sell_type": "PE",
-          "buy_strike": 24800,
+          "buy_strike": 24850,
           "buy_type": "PE",
-          "sell_price": 60.14,
-          "buy_price": 13.85,
-          "sell_tv_symbol": "NIFTY08DEC2625150PE",
-          "buy_tv_symbol": "NIFTY08DEC2624800PE",
-          "stop_loss_spot": 25103.7,
+          "sell_price": 56.74,
+          "buy_price": 11.41,
+          "sell_tv_symbol": "NIFTY08DEC2625200PE",
+          "buy_tv_symbol": "NIFTY08DEC2624850PE",
+          "stop_loss_spot": 25154.7,
           "metrics": {
-            "max_profit": 3009.0,
-            "max_loss": 19741.0,
+            "max_profit": 2946.0,
+            "max_loss": 19804.0,
             "width": 350,
-            "credit": 46.29,
+            "credit": 45.33,
             "risk_reward": 0.15,
-            "pop": 77.5
+            "pop": 76.2
           }
         },
-        "bear": null,
-        "sideways": {
-          "spot": 25489.5,
-          "sell_put_strike": 25150,
-          "sell_call_strike": 25900,
-          "buy_put_strike": 24800,
-          "buy_call_strike": 26300,
-          "sell_put_price": 60.14,
-          "sell_call_price": 56.71,
-          "buy_put_price": 13.85,
-          "buy_call_price": 11.94,
-          "sell_put_tv": "NIFTY08DEC2625150PE",
-          "sell_call_tv": "NIFTY08DEC2625900CE",
-          "buy_put_tv": "NIFTY08DEC2624800PE",
-          "buy_call_tv": "NIFTY08DEC2626300CE",
-          "stop_loss_spot_low": 25058.9,
-          "stop_loss_spot_high": 25991.1,
+        "bear": {
+          "spot": 25472.12,
+          "sell_strike": 25800,
+          "sell_type": "CE",
+          "buy_strike": 26150,
+          "buy_type": "CE",
+          "sell_price": 52.33,
+          "buy_price": 9.63,
+          "sell_tv_symbol": "NIFTY08DEC2625800CE",
+          "buy_tv_symbol": "NIFTY08DEC2626150CE",
+          "stop_loss_spot": 25842.7,
           "metrics": {
-            "max_profit": 5919.0,
-            "max_loss": 20081.0,
+            "max_profit": 2776.0,
+            "max_loss": 19974.0,
             "width": 350,
-            "credit": 91.06,
-            "risk_reward": 0.29,
-            "pop": 56.3
+            "credit": 42.7,
+            "risk_reward": 0.14,
+            "pop": 77.2
+          }
+        },
+        "sideways": {
+          "spot": 25472.12,
+          "sell_put_strike": 25200,
+          "sell_call_strike": 25800,
+          "buy_put_strike": 24850,
+          "buy_call_strike": 26150,
+          "sell_put_price": 56.74,
+          "sell_call_price": 52.33,
+          "buy_put_price": 11.41,
+          "buy_call_price": 9.63,
+          "sell_put_tv": "NIFTY08DEC2625200PE",
+          "sell_call_tv": "NIFTY08DEC2625800CE",
+          "buy_put_tv": "NIFTY08DEC2624850PE",
+          "buy_call_tv": "NIFTY08DEC2626150CE",
+          "stop_loss_spot_low": 25112.0,
+          "stop_loss_spot_high": 25888.0,
+          "metrics": {
+            "max_profit": 5722.0,
+            "max_loss": 17028.0,
+            "width": 350,
+            "credit": 88.03,
+            "risk_reward": 0.34,
+            "pop": 53.4
           }
         }
       }
@@ -65,6 +108,144 @@
         "sideways": null
       }
     },
-    "stock_options": []
+    "stock_options": [
+      {
+        "underlying": "RELIANCE",
+        "direction": "bullish",
+        "headline": "Long CE (bullish) on RELIANCE exp 26 Jan (55 DTE) -- B CE 1,440",
+        "strategy": "Long CE (bullish)",
+        "expiry": "2027-01-26",
+        "iv_rank": 1.1,
+        "max_profit": null,
+        "max_loss": 12200.0,
+        "breakevens": [
+          1488.8
+        ],
+        "legs": [
+          {
+            "action": "BUY",
+            "type": "CE",
+            "strike": "1440",
+            "premium": 48.8,
+            "symbol": "RELIANCE26JAN271440CE",
+            "lots": 1
+          }
+        ],
+        "exit_rules": [
+          "Book 50 % at 73.20",
+          "Exit at 29.28 (40% loss)",
+          "Exit with 7-10 DTE left (by 45 DTE) -- theta acceleration is the buyer's main enemy",
+          "Sell into an IV spike even if the price target is not hit"
+        ]
+      },
+      {
+        "underlying": "HCLTECH",
+        "direction": "bullish",
+        "headline": "Bullish CE Debit Spread on HCLTECH exp 26 Jan (55 DTE) -- B CE 1,680 / S CE 1,740",
+        "strategy": "Bullish CE Debit Spread",
+        "expiry": "2027-01-26",
+        "iv_rank": 1.6,
+        "max_profit": 12086.0,
+        "max_loss": 8914.0,
+        "breakevens": [
+          1705.47
+        ],
+        "legs": [
+          {
+            "action": "BUY",
+            "type": "CE",
+            "strike": "1680",
+            "premium": 41.02,
+            "symbol": "HCLTECH26JAN271680CE",
+            "lots": 1
+          },
+          {
+            "action": "SELL",
+            "type": "CE",
+            "strike": "1740",
+            "premium": 15.55,
+            "symbol": "HCLTECH26JAN271740CE",
+            "lots": 1
+          }
+        ],
+        "exit_rules": [
+          "Close at 20.72/unit (60 % of max)",
+          "Close at 12.74/unit (50 % of cost)",
+          "Exit by 45 DTE"
+        ]
+      },
+      {
+        "underlying": "INFY",
+        "direction": "bullish",
+        "headline": "Bullish CE Debit Spread on INFY exp 26 Jan (55 DTE) -- B CE 1,580 / S CE 1,640",
+        "strategy": "Bullish CE Debit Spread",
+        "expiry": "2027-01-26",
+        "iv_rank": 0.4,
+        "max_profit": 12760.0,
+        "max_loss": 11240.0,
+        "breakevens": [
+          1608.1
+        ],
+        "legs": [
+          {
+            "action": "BUY",
+            "type": "CE",
+            "strike": "1580",
+            "premium": 45.63,
+            "symbol": "INFY26JAN271580CE",
+            "lots": 1
+          },
+          {
+            "action": "SELL",
+            "type": "CE",
+            "strike": "1640",
+            "premium": 17.53,
+            "symbol": "INFY26JAN271640CE",
+            "lots": 1
+          }
+        ],
+        "exit_rules": [
+          "Close at 19.14/unit (60 % of max)",
+          "Close at 14.05/unit (50 % of cost)",
+          "Exit by 45 DTE"
+        ]
+      },
+      {
+        "underlying": "AXISBANK",
+        "direction": "bullish",
+        "headline": "Bullish CE Debit Spread on AXISBANK exp 26 Jan (55 DTE) -- B CE 1,140 / S CE 1,200",
+        "strategy": "Bullish CE Debit Spread",
+        "expiry": "2027-01-26",
+        "iv_rank": 1.4,
+        "max_profit": 21875.0,
+        "max_loss": 15625.0,
+        "breakevens": [
+          1165.0
+        ],
+        "legs": [
+          {
+            "action": "BUY",
+            "type": "CE",
+            "strike": "1140",
+            "premium": 34.11,
+            "symbol": "AXISBANK26JAN271140CE",
+            "lots": 1
+          },
+          {
+            "action": "SELL",
+            "type": "CE",
+            "strike": "1200",
+            "premium": 9.11,
+            "symbol": "AXISBANK26JAN271200CE",
+            "lots": 1
+          }
+        ],
+        "exit_rules": [
+          "Close at 21.00/unit (60 % of max)",
+          "Close at 12.50/unit (50 % of cost)",
+          "Exit by 45 DTE"
+        ]
+      }
+    ]
   }
 }
