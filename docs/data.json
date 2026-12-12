@@ -1,137 +1,137 @@
 {
-  "generated_at": "2026-12-12T01:24:33.450531+05:30",
-  "spot": 25476.41,
+  "generated_at": "2026-12-12T08:29:56.756973+05:30",
+  "spot": 25437.86,
   "results": {
     "next_week": {
       "bull": {
-        "spot": 25476.41,
+        "spot": 25437.86,
         "sell_strike": 25150,
         "sell_type": "PE",
-        "buy_strike": 24900,
+        "buy_strike": 25000,
         "buy_type": "PE",
-        "sell_price": 34.47,
-        "buy_price": 8.12,
+        "sell_price": 22.92,
+        "buy_price": 6.88,
         "sell_tv_symbol": "NIFTY15DEC2625150PE",
-        "buy_tv_symbol": "NIFTY15DEC2624900PE",
-        "stop_loss_spot": 25123.7,
+        "buy_tv_symbol": "NIFTY15DEC2625000PE",
+        "stop_loss_spot": 25134.0,
         "metrics": {
-          "max_profit": 1713.0,
-          "max_loss": 14537.0,
-          "width": 250,
-          "credit": 26.35,
+          "max_profit": 1043.0,
+          "max_loss": 8707.0,
+          "width": 150,
+          "credit": 16.04,
           "risk_reward": 0.12,
-          "pop": 82.5
+          "pop": 85.1
         }
       },
       "bear": {
-        "spot": 25476.41,
-        "sell_strike": 25850,
+        "spot": 25437.86,
+        "sell_strike": 25750,
         "sell_type": "CE",
-        "buy_strike": 26100,
+        "buy_strike": 25950,
         "buy_type": "CE",
-        "sell_price": 31.7,
-        "buy_price": 6.87,
-        "sell_tv_symbol": "NIFTY15DEC2625850CE",
-        "buy_tv_symbol": "NIFTY15DEC2626100CE",
-        "stop_loss_spot": 25874.8,
+        "sell_price": 21.44,
+        "buy_price": 5.36,
+        "sell_tv_symbol": "NIFTY15DEC2625750CE",
+        "buy_tv_symbol": "NIFTY15DEC2625950CE",
+        "stop_loss_spot": 25766.1,
         "metrics": {
-          "max_profit": 1614.0,
-          "max_loss": 14636.0,
-          "width": 250,
-          "credit": 24.83,
-          "risk_reward": 0.11,
-          "pop": 83.8
+          "max_profit": 1045.0,
+          "max_loss": 11955.0,
+          "width": 200,
+          "credit": 16.08,
+          "risk_reward": 0.09,
+          "pop": 85.2
         }
       },
       "sideways": {
-        "spot": 25476.41,
+        "spot": 25437.86,
         "sell_put_strike": 25150,
-        "sell_call_strike": 25850,
-        "buy_put_strike": 24900,
-        "buy_call_strike": 26100,
-        "sell_put_price": 34.47,
-        "sell_call_price": 31.7,
-        "buy_put_price": 8.12,
-        "buy_call_price": 6.87,
+        "sell_call_strike": 25750,
+        "buy_put_strike": 25000,
+        "buy_call_strike": 25950,
+        "sell_put_price": 22.92,
+        "sell_call_price": 21.44,
+        "buy_put_price": 6.88,
+        "buy_call_price": 5.36,
         "sell_put_tv": "NIFTY15DEC2625150PE",
-        "sell_call_tv": "NIFTY15DEC2625850CE",
-        "buy_put_tv": "NIFTY15DEC2624900PE",
-        "buy_call_tv": "NIFTY15DEC2626100CE",
-        "stop_loss_spot_low": 25098.8,
-        "stop_loss_spot_high": 25901.2,
+        "sell_call_tv": "NIFTY15DEC2625750CE",
+        "buy_put_tv": "NIFTY15DEC2625000PE",
+        "buy_call_tv": "NIFTY15DEC2625950CE",
+        "stop_loss_spot_low": 25117.9,
+        "stop_loss_spot_high": 25782.1,
         "metrics": {
-          "max_profit": 3327.0,
-          "max_loss": 12923.0,
-          "width": 250,
-          "credit": 51.18,
-          "risk_reward": 0.26,
-          "pop": 66.3
+          "max_profit": 2088.0,
+          "max_loss": 10912.0,
+          "width": 150,
+          "credit": 32.12,
+          "risk_reward": 0.19,
+          "pop": 70.3
         }
       },
       "v2": {
         "bull": {
-          "spot": 25476.41,
-          "sell_strike": 25200,
+          "spot": 25437.86,
+          "sell_strike": 25250,
           "sell_type": "PE",
-          "buy_strike": 24950,
+          "buy_strike": 25000,
           "buy_type": "PE",
-          "sell_price": 46.7,
-          "buy_price": 11.06,
-          "sell_tv_symbol": "NIFTY15DEC2625200PE",
-          "buy_tv_symbol": "NIFTY15DEC2624950PE",
-          "stop_loss_spot": 25164.4,
+          "sell_price": 39.8,
+          "buy_price": 6.88,
+          "sell_tv_symbol": "NIFTY15DEC2625250PE",
+          "buy_tv_symbol": "NIFTY15DEC2625000PE",
+          "stop_loss_spot": 25217.1,
           "metrics": {
-            "max_profit": 2317.0,
-            "max_loss": 13933.0,
+            "max_profit": 2140.0,
+            "max_loss": 14110.0,
             "width": 250,
-            "credit": 35.64,
-            "risk_reward": 0.17,
-            "pop": 78.7
+            "credit": 32.92,
+            "risk_reward": 0.15,
+            "pop": 75.4
           }
         },
         "bear": {
-          "spot": 25476.41,
-          "sell_strike": 25750,
+          "spot": 25437.86,
+          "sell_strike": 25650,
           "sell_type": "CE",
-          "buy_strike": 26050,
+          "buy_strike": 25900,
           "buy_type": "CE",
-          "sell_price": 49.58,
-          "buy_price": 10.4,
-          "sell_tv_symbol": "NIFTY15DEC2625750CE",
-          "buy_tv_symbol": "NIFTY15DEC2626050CE",
-          "stop_loss_spot": 25789.2,
+          "sell_price": 39.86,
+          "buy_price": 7.31,
+          "sell_tv_symbol": "NIFTY15DEC2625650CE",
+          "buy_tv_symbol": "NIFTY15DEC2625900CE",
+          "stop_loss_spot": 25682.5,
           "metrics": {
-            "max_profit": 2547.0,
-            "max_loss": 16953.0,
-            "width": 300,
-            "credit": 39.18,
+            "max_profit": 2116.0,
+            "max_loss": 14134.0,
+            "width": 250,
+            "credit": 32.55,
             "risk_reward": 0.15,
-            "pop": 76.2
+            "pop": 75.8
           }
         },
         "sideways": {
-          "spot": 25476.41,
-          "sell_put_strike": 25200,
-          "sell_call_strike": 25750,
-          "buy_put_strike": 24950,
-          "buy_call_strike": 26050,
-          "sell_put_price": 46.7,
-          "sell_call_price": 49.58,
-          "buy_put_price": 11.06,
-          "buy_call_price": 10.4,
-          "sell_put_tv": "NIFTY15DEC2625200PE",
-          "sell_call_tv": "NIFTY15DEC2625750CE",
-          "buy_put_tv": "NIFTY15DEC2624950PE",
-          "buy_call_tv": "NIFTY15DEC2626050CE",
-          "stop_loss_spot_low": 25125.2,
-          "stop_loss_spot_high": 25824.8,
+          "spot": 25437.86,
+          "sell_put_strike": 25250,
+          "sell_call_strike": 25650,
+          "buy_put_strike": 25000,
+          "buy_call_strike": 25900,
+          "sell_put_price": 39.8,
+          "sell_call_price": 39.86,
+          "buy_put_price": 6.88,
+          "buy_call_price": 7.31,
+          "sell_put_tv": "NIFTY15DEC2625250PE",
+          "sell_call_tv": "NIFTY15DEC2625650CE",
+          "buy_put_tv": "NIFTY15DEC2625000PE",
+          "buy_call_tv": "NIFTY15DEC2625900CE",
+          "stop_loss_spot_low": 25184.5,
+          "stop_loss_spot_high": 25715.5,
           "metrics": {
-            "max_profit": 4863.0,
-            "max_loss": 14637.0,
+            "max_profit": 4256.0,
+            "max_loss": 11994.0,
             "width": 250,
-            "credit": 74.82,
-            "risk_reward": 0.33,
-            "pop": 55.0
+            "credit": 65.47,
+            "risk_reward": 0.35,
+            "pop": 51.3
           }
         }
       }
@@ -148,61 +148,75 @@
     },
     "stock_options": [
       {
-        "underlying": "RELIANCE",
+        "underlying": "INFY",
         "direction": "bearish",
-        "headline": "Long PE (bearish) on RELIANCE exp 26 Jan (46 DTE) -- B PE 1,500",
-        "strategy": "Long PE (bearish)",
+        "headline": "Bearish PE Debit Spread on INFY exp 26 Jan (45 DTE) -- B PE 1,620 / S PE 1,560",
+        "strategy": "Bearish PE Debit Spread",
         "expiry": "2027-01-26",
-        "iv_rank": 0.6,
-        "max_profit": 364400.0,
-        "max_loss": 10600.0,
+        "iv_rank": 1.1,
+        "max_profit": 13876.0,
+        "max_loss": 10124.0,
         "breakevens": [
-          1457.6
+          1594.69
         ],
         "legs": [
           {
             "action": "BUY",
             "type": "PE",
-            "strike": "1500",
-            "premium": 42.4,
-            "symbol": "RELIANCE26JAN271500PE",
+            "strike": "1620",
+            "premium": 38.15,
+            "symbol": "INFY26JAN271620PE",
+            "lots": 1
+          },
+          {
+            "action": "SELL",
+            "type": "PE",
+            "strike": "1560",
+            "premium": 12.84,
+            "symbol": "INFY26JAN271560PE",
             "lots": 1
           }
         ],
         "exit_rules": [
-          "Book 50 % at 63.60",
-          "Exit at 25.44 (40% loss)",
-          "Exit with 7-10 DTE left (by 36 DTE) -- theta acceleration is the buyer's main enemy",
-          "Sell into an IV spike even if the price target is not hit"
+          "Close at 20.81/unit (60 % of max)",
+          "Close at 12.65/unit (50 % of cost)",
+          "Exit by 35 DTE"
         ]
       },
       {
-        "underlying": "TCS",
-        "direction": "bearish",
-        "headline": "Long PE (bearish) on TCS exp 26 Jan (46 DTE) -- B PE 3,200",
-        "strategy": "Long PE (bearish)",
+        "underlying": "LT",
+        "direction": "bullish",
+        "headline": "Bullish CE Debit Spread on LT exp 26 Jan (45 DTE) -- B CE 3,500 / S CE 3,700",
+        "strategy": "Bullish CE Debit Spread",
         "expiry": "2027-01-26",
-        "iv_rank": 2.4,
-        "max_profit": 544999.0,
-        "max_loss": 15001.0,
+        "iv_rank": 31.9,
+        "max_profit": 16982.0,
+        "max_loss": 13018.0,
         "breakevens": [
-          3114.28
+          3586.79
         ],
         "legs": [
           {
             "action": "BUY",
-            "type": "PE",
-            "strike": "3200",
-            "premium": 85.72,
-            "symbol": "TCS26JAN273200PE",
+            "type": "CE",
+            "strike": "3500",
+            "premium": 129.85,
+            "symbol": "LT26JAN273500CE",
+            "lots": 1
+          },
+          {
+            "action": "SELL",
+            "type": "CE",
+            "strike": "3700",
+            "premium": 43.06,
+            "symbol": "LT26JAN273700CE",
             "lots": 1
           }
         ],
         "exit_rules": [
-          "Book 50 % at 128.58",
-          "Exit at 51.43 (40% loss)",
-          "Exit with 7-10 DTE left (by 36 DTE) -- theta acceleration is the buyer's main enemy",
-          "Sell into an IV spike even if the price target is not hit"
+          "Close at 67.93/unit (60 % of max)",
+          "Close at 43.39/unit (50 % of cost)",
+          "Exit by 35 DTE"
         ]
       }
     ]
